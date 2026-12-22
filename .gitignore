@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+client/dist/
+client/build/
+dist/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+client/.env
+server/.env
+
+# Local embedded database & runtime data
+server/.data/
+*.log
+npm-debug.log*
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Packaged Documentation Zip Archives
+ShopEZ_Template_Documents*.zip
+client/public/downloads/
+
+# Local workspace helper configs & scratch notes
+.agents/
+.claude/
+AGENTS.md
+skills-lock.json
+PROJECT_CONTEXT.md
+IMPLEMENTATION_PLAN.md
+REQUIREMENTS_MATRIX.md
+DEVELOPMENT_PROGRESS.md
+DESIGN_SYSTEM.md
